@@ -5,8 +5,8 @@
 ####美国是个自由开放的国度，还拥有非常先进的网络技术，这使得美国线路，成为最热门VPN的线路。然而如今各式各样的VPN琳琅满目，要想找到一款好用的美国VPN是一项很难的工作，免费的VPN稳定性和安全性得不到保证，也容易出现各种问题。经过我们的测试，下面列出了5个稳定快速的美国VPN。
 
 ***
-###1. ExpressVPN – 最好的美国VPN
-
+###1. ExpressVPN – 最好的美国VPN ———— https://www.expressvpn.com/
+<a href="https://www.expressvpn.com/"><img src="https://mihvhereua-flywheel.netdna-ssl.com/wp-content/uploads/2015/04/ExpressVPN-logo.png" width="200"  height="60"></a>
 
 ####ExpressVPN以速度快，稳定性好而闻名。在测试中我们发现，挂上ExpressVPN后网速并未受到什么影响，大多数时候都接近网络最大接入速度。ExpressVPN现在提供10多条美国线路，不仅能让你伪装成美国IP高速上网，而且玩游戏、看视频都很流畅。
 
@@ -89,7 +89,6 @@
 近期免费的VPN都是非常热门，但是有很多原因说明你应该考虑购买付费VPN：
 
 ####正所谓天下没有免费的午餐，免费VPN也需要投入才能维持下去。所以通常会通过捆绑安装恶意软件，植入广告，出售用户信息来盈利。而且因为投入少，往往会限制使用流量，速度慢，稳定性差。在安全方面，免费VPN一般只提供安全性很低的PPTP加密协议，甚至根本不加密上网数据。相反，付费的美国VPN使用256位OpenVPN加密技术，能提供更好的体验。
-
 
 
 

@@ -5,7 +5,8 @@
 ####美国是个自由开放的国度，还拥有非常先进的网络技术，这使得美国线路，成为最热门VPN的线路。然而如今各式各样的VPN琳琅满目，要想找到一款好用的美国VPN是一项很难的工作，免费的VPN稳定性和安全性得不到保证，也容易出现各种问题。经过我们的测试，下面列出了5个稳定快速的美国VPN。
 
 ***
-###1. ExpressVPN – 最好的美国VPN ———— https://www.expressvpn.com/
+###1. ExpressVPN – 最好的美国VPN 
+      https://www.expressvpn.com/
 <a href="https://www.expressvpn.com/"><img src="https://mihvhereua-flywheel.netdna-ssl.com/wp-content/uploads/2015/04/ExpressVPN-logo.png" width="200"  height="60"></a>
 
 ####ExpressVPN以速度快，稳定性好而闻名。在测试中我们发现，挂上ExpressVPN后网速并未受到什么影响，大多数时候都接近网络最大接入速度。ExpressVPN现在提供10多条美国线路，不仅能让你伪装成美国IP高速上网，而且玩游戏、看视频都很流畅。
@@ -16,14 +17,14 @@
 
 ####缺点：价格稍贵
 
-####访问 ExpressVPN
+####访问 ExpressVPN ：https://www.expressvpn.com/
 
 ***
 
 
 ###2. HideMyAss
 
-
+<a href="https://www.hidemyass.com/"><img src="https://mihvhereua-flywheel.netdna-ssl.com/wp-content/uploads/2015/06/Hidemyass-logo.png" width="200"  height="60"></a>
 ####HideMyAss是一家位于英国的老牌VPN提供商。其最大的优势是拥有世界上最多的VPN服务器，包括356台美国服务器，其它服务器遍布200多个国家。所以你可以有更多的选择，不必担心某条线路无法使用。
 
 ####特色：不限制速度和使用流量。支持各种常见终端设备，手机、电脑、平板甚至互联网电视。允许一个帐号最多同时连接2个设备。
@@ -38,7 +39,7 @@
 
 ###3. PureVPN
 
-
+<a href="https://www.hidemyass.com/"><img src="https://mihvhereua-flywheel.netdna-ssl.com/wp-content/uploads/2015/06/Hidemyass-logo.png" width="200"  height="60"></a>
 ####PureVPN是一家香港的VPN服务商，与HideMyAss一样，PureVPN也拥有庞大的VPN服务器网络，其中包括161台美国服务器，能保证总有一条线路是高速的。
 
 ####特色：同时连接5个设备，256位数据加密，自动选择VPN协议的功能，隧道分离技术（减少VPN网关负荷，增强用户体验）
@@ -56,7 +57,7 @@
 
 ###4. VyprVPN
 
-
+<a href="https://www.hidemyass.com/"><img src="https://mihvhereua-flywheel.netdna-ssl.com/wp-content/uploads/2015/06/Hidemyass-logo.png" width="200"  height="60"></a>
 ####VyprVPN是个速度快，安全稳定的美国VPN，尤其是在移动设备上的表现，让人非常满意。
 
 ####特色：客户端友好支持移动设备，允许同时连接3个设备，Chameleon协议（专门用于突破防火墙封锁），不限流量，附送免费的存储空间。
@@ -71,7 +72,7 @@
 
 ###5. IPVanish
 
-
+<a href="https://www.hidemyass.com/"><img src="https://mihvhereua-flywheel.netdna-ssl.com/wp-content/uploads/2015/06/Hidemyass-logo.png" width="200"  height="60"></a>
 ####不同于其它VPN服务商，IPVanish同时还是网络服务提供商，言下之意，他们使用自己的网络和设备，没有经过任何第三方，这不仅意味着速度上有优势，还保证了用户隐私安全。除此之外，IPVanish公司位于美国，提供很多美国IP的服务器，也是个不错的美国VPN。
 
 ####特色：不保留用户上网记录，使用共享IP，256位OpenVPN加密技术。
